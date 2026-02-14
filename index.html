@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SK ❤️ Rev</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="slider">
+
+    <!-- Slide 1 -->
+    <section class="slide active">
+        <h1>Hey Rev 💕</h1>
+        <h2>To my forever ♾️</h2>
+        <img src="cat.png" class="slide-gif">
+        <p class="arrow">Click here ↓</p>
+        <div class="heart" onclick="showLove()">❤️</div>
+
+    </section>
+
+    <!-- Slide 2 -->
+    <section class="slide">
+        <h1>Will you be my Valentine? 💍</h1>
+        <img src="heart-love.gif" class="slide-gif">
+        <button onclick="showYes()">YES 😍</button>
+        <button id="noBtn">NO 😜</button>
+        <div id="yesMessage" style="display:none;">
+            <h2>She said YES 💍❤️</h2>
+            <p id = "surpriseText" class ="clickable"
+            onclick="nextSlide()"> Tap here for your surprise 🎁</p>
+        </div>
+    </section>
+
+    <!-- Slide 3 -->
+    <section class="slide">
+        <h1 id = "chemQ">Are you a catalyst?🧪</h1>
+        <h2 id = "chemA" style="display:none;">Because you speed up my heartbeat every time 🫀⚡</h2>
+        <img src="angry.gif"class="slide-gif"id="gif3"
+        style="display:none;">
+        <p id="songText"style="display:none;">This is one is for you🎵</p>
+        <img src="qr.png" class="qr" id="qr3"
+        style="display:none;">
+        <h2 id="finalLove" 
+        style="display:none;">I Love You Rev 🫶🏼💌</h2>
+    </section>
+
+    <!-- Slide 4 — Teacher Mode -->
+    <section class="slide" id="teacherSlide">
+
+    <h1 class="chalk-title">Teacher clicked NO 😳</h1>
+
+    <h2 class="chalk-text"></h2>
+
+    <img src="teacher.gif" class="slide-gif teacher-gif">
+
+    <p class="reexam" onclick="goBack()">
+        Re-exam ku ready haa? 📚✨
+    </p>
+    </section>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
